@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>𝘈𝘕 𝘗𝘏𝘈𝘕 𝘗𝘙𝘖𝘕𝘌𝘞👑</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #0a0a0a;
+        font-family: Arial, sans-serif;
+        color: #fff;
+    }
+
+    /* --- KHUNG LOGIN KEY --- */
+    .key-box {
+        width: 350px;
+        margin: 120px auto;
+        padding: 25px;
+        background: #141414;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 0 25px rgba(255,255,255,0.2);
+    }
+
+    input {
+        width: 90%;
+        padding: 12px;
+        border-radius: 10px;
+        border: none;
+        margin-top: 12px;
+        outline: none;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    /* --- MENU CHÍNH --- */
+    .menu-box {
+        display: none;
+        width: 350px;
+        margin: 40px auto;
+        padding: 25px;
+        background: #141414;
+        border-radius: 15px;
+        box-shadow: 0 0 25px rgba(0,255,255,0.25);
+        border: 1px solid #00eaff44;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        text-shadow: 0 0 10px #00f5ff;
+        font-size: 22px;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 14px;
+        margin-bottom: 12px;
+        font-size: 17px;
+        background: #0f2f36;
+        border: 1px solid #00f5ff;
+        border-radius: 10px;
+        color: #00faff;
+        cursor: pointer;
+        transition: .25s;
+        box-shadow: 0 0 12px #00d5ff66 inset;
+    }
+
+    .btn:hover {
+        background: #00faff;
+        color: #000;
+        box-shadow: 0 0 20px #00faff;
+        transform: scale(1.03);
+    }
+
+    .footer {
+        margin-top: 20px;
+        text-align: center;
+        color: #aaa;
+        font-size: 13px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- 🔐 KHUNG NHẬP KEY -->
+<div class="key-box" id="keyBox">
+    <h2>NHẬP KEY ĐỂ VÀO MENU</h2>
+    <input type="text" id="keyInput" placeholder="Nhập key tại đây">
+    <button class="btn" onclick="checkKey()">XÁC NHẬN</button>
+    <p style="color:red; margin-top:10px; display:none;" id="keyError">Sai key rồi!</p>
+</div>
+
+<!-- MENU CHÍNH -->
+<div class="menu-box" id="menuBox">
+    <h2>𝘈𝘕 𝘗𝘏𝘈𝘕 𝘗𝘙𝘖𝘕𝘌𝘞👑</h2>
+
+    <button class="btn" onclick="openFixRung()">⚡ Fix Rung</button>
+    <button class="btn" onclick="openFixLo()">🎯 Fix Lố </button>
+    <button class="btn" onclick="openTam50()">🎯 Nhẹ Tâm 50%</button>
+    <button class="btn" onclick="openAimlock()">🔥 Aimlock </button>
+    <button class="btn" onclick="openToiUu()">⚙️ Tối Ưu Cấu Hình</button>
+    <button class="btn" onclick="openSetting()">🔧 Cài Đặt</button>
+
+    <div class="footer">
+        Version 1.0 – ᴍᴇɴᴜ ᴀɴᴘʜᴀɴғɪʟᴇ📌
+    </div>
+</div>
+
+<script>
+const KEY = "Devanphan";  // <<< KEY BẠN YÊU CẦU
+
+function checkKey() {
+    const userKey = document.getElementById("keyInput").value;
+    const errorText = document.getElementById("keyError");
+
+    if (userKey === KEY) {
+        document.getElementById("keyBox").style.display = "none";
+        document.getElementById("menuBox").style.display = "block";
+    } else {
+        errorText.style.display = "block";
+    }
+}
+
+function openFixRung() { alert("Đã mở Fix Rung"); }
+function openFixLo() { alert("Đã mở Fix Lố Nhẹ"); }
+function openTam50() { alert("Nhẹ Tâm 50%"); }
+function openAimlock() { alert("Aimlock"); }
+function openToiUu() { alert("Tối ưu cấu hình"); }
+function openSetting() { alert("Cài đặt giao diện"); }
+</script>
+
+</body>
+</html>
